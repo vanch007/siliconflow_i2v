@@ -165,3 +165,8 @@ python main.py 图片路径/图片.jpg --output-dir 自定义/输出 --negative-
 ## 许可证
 
 [MIT许可证](LICENSE)
+
+## Author
+
+- **X (Twitter)**: [@vanchYe](https://x.com/vanchYe) — Mac Local AI / Apple Silicon MLX benchmarks & ports
+- **GitHub**: [vanch007](https://github.com/vanch007)
